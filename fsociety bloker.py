@@ -1,8 +1,8 @@
 import tkinter as tk
 from tkinter import messagebox
 
-# ================== USTAW SWOJE HASŁO ==================
-HASLO = "fsociety"   # ← ZMIEŃ NA SWOJE
+# ================== CHANGS INTO YOUR PASSWORD  ========
+HASLO = "fsociety"   # ← CHANGS PASSWORD
 # ======================================================
 
 class FsocietyBlocker:
