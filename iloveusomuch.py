@@ -8,7 +8,7 @@ HASLO = "leo"   # ← CHANGS PASSWORD
 class FsocietyBlocker:
     def __init__(self):
         self.root = tk.Tk()
-        self.root.title("Windows is blocked")
+        self.root.title("Windows is blocked by wosov . you have been fucked")
         self.root.attributes('-fullscreen', True)
         self.root.configure(bg='black')
         self.root.overrideredirect(True)      
@@ -117,7 +117,7 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
                                   font=("Courier", 60, "bold"), fg="#00ff41", bg="black")
         self.timer_label.pack(pady=40)
 
-        tk.Label(right, text="fsociety • by @osasek_fsociety_tech", 
+        tk.Label(right, text="fsociety • by @wosov", 
                 font=("Courier", 20), fg="#555555", bg="black").pack(side='bottom', pady=30)
 
     def update_timer(self):
@@ -133,10 +133,10 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
     def check_password(self):
         if self.entry.get() == HASLO:
-            messagebox.showinfo("Odblokowano", "✅ Poprawne hasło!\nfsociety zaakceptowało Cię.")
+            messagebox.showinfo("right goodboy/girl", "✅ im proud of uu.")
             self.root.destroy()
         else:
-            messagebox.showerror("Błąd", "❌ Niepoprawne hasło!")
+            messagebox.showerror("wrong lol dont try", "❌ u cant bitch")
 
     def force_focus(self):
         self.root.focus_force()
