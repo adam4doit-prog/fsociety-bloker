@@ -14,7 +14,7 @@ class FsocietyBlocker:
         self.root.overrideredirect(True)      
         self.root.attributes('-topmost', True) 
 
-        self.time_left = 0 * 12  
+          
 
         self.setup_ui()
         self.update_timer()
