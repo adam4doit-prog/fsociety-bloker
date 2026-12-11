@@ -2,7 +2,7 @@ import tkinter as tk
 from tkinter import messagebox
 
 # ================== CHANGS INTO YOUR PASSWORD  ========
-HASLO = "fsociety"   # ← CHANGS PASSWORD
+HASLO = "leo"   # ← CHANGS PASSWORD
 # ======================================================
 
 class FsocietyBlocker:
